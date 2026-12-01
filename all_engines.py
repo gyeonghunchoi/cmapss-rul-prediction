@@ -26,12 +26,3 @@ for j in range(len(sensors)):
 
 plt.tight_layout()
 plt.savefig("figures/all_sensors_rul.png")
-
-# 1. 사용할 센서 14개 목록 만들기
-# 2. 격자 도화지 만들고 칸을 한 줄로 펴기
-# 3. 센서마다 반복:
-#    3-1. 엔진마다 반복:
-#         - 이 엔진만 고르기
-#         - 이 센서 칸에 RUL-센서값 선 그리기
-#    3-2. 이 칸 제목 달고, x축 뒤집기
-# 4. 간격 정리하고 저장
